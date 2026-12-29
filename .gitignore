@@ -1,0 +1,48 @@
+# Local environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage*
+build/
+dist/
+
+# Home Assistant runtime and credentials
+.storage/
+config/
+backups/
+.env
+.env.*
+secrets.yaml
+secrets.yml
+credentials.json
+*.pem
+*.key
+*.p12
+*.pfx
+*.db
+*.sqlite*
+
+# Raw device research and local artifacts
+private/
+local/
+raw/
+capture/
+captures/
+*.apk
+*.dex
+*.jar
+*.zip
+*.pcap
+*.pcapng
+*.btsnoop
+*.hci
+*.log
+*.trace
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
